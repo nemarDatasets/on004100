@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HUP iEEG Epilepsy Dataset",
-  "description": "De-identified intracranial EEG recordings from 58 patients undergoing surgical evaluation for drug-resistant epilepsy at the Hospital of the University of Pennsylvania. Recordings used subdural grid, strip, and depth electrodes (ECoG) or stereotactically placed depth electrodes (SEEG), and include interictal and ictal periods. The dataset provides electrode localizations in ICBM152 MNI space, clinically determined seizure onset channels, and channels overlapping the resection or ablation zone segmented from the resection cavity.",
-  "methods_description": "Patients underwent intracranial EEG with ECoG or SEEG electrodes and subsequently received surgical resection or laser ablation. Electrodes were localized in ICBM152 MNI space, and resection zones were determined by segmenting the resection cavity. The data were converted to BIDS format using MNE-BIDS.",
+  "description": "De-identified intracranial EEG recordings from 58 patients undergoing surgical evaluation for drug-resistant epilepsy at the Hospital of the University of Pennsylvania. Patients were implanted with subdural grid, strip, and depth electrodes (ECoG) or stereotactically placed depth electrodes (SEEG), and later treated with resection or laser ablation. The dataset provides interictal and ictal recordings, electrode localizations in ICBM152 MNI space, clinically determined seizure onset channels, and channels overlapping the resection or ablation zone.",
+  "methods_description": "Intracranial EEG was recorded with subdural grid/strip/depth electrodes or stereotactic depth electrodes during clinical epilepsy monitoring. Resection cavities were segmented to determine the resection/ablation zone, and electrodes were localized in ICBM152 MNI space. Data were converted to BIDS using MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -26,19 +26,23 @@
       "term": "iEEG"
     },
     {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Drug Resistant Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069279"
+    },
+    {
       "term": "electrocorticography"
     },
     {
       "term": "stereo-EEG"
     },
     {
-      "term": "drug resistant epilepsy"
-    },
-    {
       "term": "seizure onset zone"
-    },
-    {
-      "term": "epilepsy surgery"
     }
   ],
   "related_identifiers": [
@@ -80,8 +84,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "2adbcd5508c48b85cdcd0c7a05c81e8394f0238c4299539a49e28755b075bcc5"
+  "source_hash": "6ef2341be182bbf981ec2ee2f278482a30d7c4fc8540f52eb7a0a2b5635bdf38"
 }
